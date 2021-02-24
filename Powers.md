@@ -1,0 +1,1 @@
+[Strider](https://github.com/UltrusBot/MobOrigins/wiki/Strider)
