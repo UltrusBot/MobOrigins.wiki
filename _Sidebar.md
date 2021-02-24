@@ -1,6 +1,10 @@
 [Home](https://github.com/UltrusBot/MobOrigins/wiki/)
 
 ***
+[**Powers**](https://github.com/UltrusBot/MobOrigins/wiki/Powers)
+
+
+***
 **Origins**
 
 
