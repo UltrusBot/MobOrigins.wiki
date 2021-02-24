@@ -1,0 +1,17 @@
+[Home](https://github.com/UltrusBot/MobOrigins/wiki/)
+
+***
+**Origins**
+
+
+[Strider](https://github.com/UltrusBot/MobOrigins/wiki/Strider)
+
+[Snow Golem](https://github.com/UltrusBot/MobOrigins/wiki/Snowgolem)
+
+[Slime](https://github.com/UltrusBot/MobOrigins/wiki/Slime)
+
+[Evoker](https://github.com/UltrusBot/MobOrigins/wiki/Evoker)
+
+[Witch](https://github.com/UltrusBot/MobOrigins/wiki/Witch)
+
+[Guardian](https://github.com/UltrusBot/MobOrigins/wiki/Guardian)
