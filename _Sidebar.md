@@ -19,3 +19,5 @@
 [Witch](https://github.com/UltrusBot/MobOrigins/wiki/Witch)
 
 [Guardian](https://github.com/UltrusBot/MobOrigins/wiki/Guardian)
+
+[Elder Guardian](https://github.com/UltrusBot/MobOrigins/wiki/Elder-Guardian)
