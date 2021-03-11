@@ -21,3 +21,10 @@
 [Guardian](https://github.com/UltrusBot/MobOrigins/wiki/Guardian)
 
 [Elder Guardian](https://github.com/UltrusBot/MobOrigins/wiki/Elder-Guardian)
+
+[Bee](https://github.com/UltrusBot/MobOrigins/wiki/Bee)
+
+[Wolf](https://github.com/UltrusBot/MobOrigins/wiki/Wolf)
+
+[Fox](https://github.com/UltrusBot/MobOrigins/wiki/Fox)
+
