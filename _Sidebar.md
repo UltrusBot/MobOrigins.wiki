@@ -2,6 +2,7 @@
 
 ***
 [**Powers**](https://github.com/UltrusBot/MobOrigins/wiki/Powers)
+
 [**Power Types**](https://github.com/UltrusBot/MobOrigins/wiki/PowerTypes)
 
 ***
