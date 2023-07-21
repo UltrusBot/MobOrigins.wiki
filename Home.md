@@ -1,2 +1,2 @@
 Welcome to the MobOrigins wiki!
-The actual wiki is [https://upl.readthedocs.io/en/latest/](https://upl.readthedocs.io/en/latest/)
+The actual wiki is [https://moborigins.ultrusmods.me/en/latest/](https://moborigins.ultrusmods.me/en/latest/)
